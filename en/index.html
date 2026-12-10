@@ -109,7 +109,7 @@
   <main>
     <article>
       <h1>Limitime Privacy Policy</h1>
-      <p class="lead">Effective: 6 August 2026 &nbsp;/&nbsp; Last updated: 21 October 2026</p>
+      <p class="lead">Effective: 6 August 2026 &nbsp;/&nbsp; Last updated: 10 December 2026</p>
       <p class="language"><a href="../" lang="ja">日本語</a>　/　<a href="../ko/" lang="ko">한국어</a></p>
 
       <section id="introduction">
@@ -173,6 +173,7 @@
 
       <section id="external-services">
         <h2>6. External Services</h2>
+        <p>From version 3.7, today’s suggestion is selected on your device using the smoking records and settings available there. During normal use, no information is sent to OpenAI to select that suggestion. The App uses the OpenAI Decisions API through Supabase Edge Functions to select challenge actions and to support suggestions in older versions. This processing sends the summaries and inputs needed for the decision, such as average counts, smoking intervals, the proportion of use by time of day, the number of days a pattern occurred, estimated ranges, challenge goals and recent action types. Raw smoking events, device and user identifiers, and authentication credentials are not sent to OpenAI.</p>
         <p>The App uses Supabase for anonymous authentication, database storage and data synchronisation. Communications with Supabase use an authentication token stored on your device. Supabase may process network information such as an IP address as part of providing its service, but the App does not store IP addresses as a field in its own application database. Supabase’s own terms and privacy policy apply to its processing.</p>
         <p>If Live Activities are enabled, the App sends to Supabase the relevant APNs start/end tokens, random installation and cycle identifiers, device type, lock start and scheduled unlock times and display status. Supabase then sends Apple APNs the token and the information required to display the Live Activity, including device type, relevant times, cycle identifier and a link back to the App. Apple’s terms apply to Apple’s processing.</p>
         <p>The App sends setup-progress events to Supabase to improve the setup process. It does not currently include SDKs whose purpose is third-party advertising, crash-reporting or cross-service advertising tracking.</p>
@@ -199,7 +200,8 @@
 
       <section id="retention-deletion">
         <h2>9. Retention and Deletion</h2>
-        <p>Confirmed usage-count difference history stored locally is limited to 2,000 records. Unsent usage-count difference history is limited to 500 records and is retained for up to 10 days from the reconnection-confirmation time. Unsent setup-progress history is limited to 100 records, unsent early-unlock history to 500 records and one pending consent record is retained until transmission succeeds. Other local settings are overwritten when changed or retained until the App is removed or the data is deleted through the App.</p>
+        <p>Setup-progress events stored in Supabase are deleted by a daily process once they are more than one calendar month old. This rule does not apply to smoking history.</p>
+        <p>From version 3.7, confirmed usage-count difference history is stored on your device for up to 1,000 records per device family (IQOS and Ploom). Unsent usage-count difference history is limited to 500 records and is retained for up to 10 days from the reconnection-confirmation time. Unsent setup-progress history is limited to 100 records, unsent early-unlock history to 500 records and one pending consent record is retained until transmission succeeds. Other local settings are overwritten when changed or retained until the App is removed or the data is deleted through the App.</p>
         <p>Supabase Live Activities cycle information and cycle-specific tokens are removed by an hourly deletion process after they have been ended for more than 24 hours. Cycles older than eight hours are treated as ended. Installation information and start tokens that have not been updated for 90 days are also removed by the hourly process.</p>
         <p>You can use <strong>Settings → Delete all data</strong> in the App to delete App data stored on your device, server-side setup progress, usage-count differences, early-unlock events, consent history, Live Activities information and tokens, and the anonymous-authentication user. This action cannot be undone and requires a network connection. After deletion, the App returns to the beginning of onboarding.</p>
         <p>If deletion fails, check your network connection and try again from Settings. Local data and the authentication session are not removed until server-side deletion succeeds.</p>
@@ -249,7 +251,7 @@
       <section id="dates">
         <h2>15. Effective and Revision Dates</h2>
         <p>Original effective date: 6 August 2026</p>
-        <p>UK English version last updated: 21 October 2026</p>
+        <p>UK English version last updated: 10 December 2026</p>
       </section>
     </article>
 
